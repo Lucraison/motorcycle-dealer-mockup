@@ -1,0 +1,18 @@
+export const merken = [
+  { naam: 'AGV',          categorie: 'Motorhelmen'     },
+  { naam: 'Bike Design',  categorie: 'Accessoires'     },
+  { naam: 'Bridgestone',  categorie: 'Motorbanden'     },
+  { naam: 'Continental',  categorie: 'Motorbanden'     },
+  { naam: 'Denicol',      categorie: 'Motorolie'       },
+  { naam: 'Dunlop',       categorie: 'Motorbanden'     },
+  { naam: 'Dynojet',      categorie: 'Tuning'          },
+  { naam: 'Hiflo Filtro', categorie: 'Filters'         },
+  { naam: 'Highway Hawk', categorie: 'Motoronderdelen' },
+  { naam: 'Hyperpro',     categorie: 'Vering'          },
+  { naam: 'K&N',          categorie: 'Filters'         },
+  { naam: 'Kappa',        categorie: 'Motorkleding'    },
+  { naam: 'Michelin',     categorie: 'Motorbanden'     },
+  { naam: 'Varta',        categorie: 'Batterijen'      },
+  { naam: 'Brembo',       categorie: 'Remmen'          },
+  { naam: 'Rizoma',       categorie: 'Accessoires'     },
+]
